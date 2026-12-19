@@ -14,7 +14,7 @@ var searchData=
   ['tensortype_11',['TensorType',['../structjazz__core_1_1TensorType.html',1,'jazz_core']]],
   ['tensortypedict_12',['TensorTypeDict',['../namespacejazz__core.html#a45ac29cfdf975c6277cb2f7f6cbcdf6e',1,'jazz_core']]],
   ['tensortypes_13',['TensorTypes',['../namespacejazz__core.html#a2372fa7cf4e11052451ff01c31475853',1,'jazz_core']]],
-  ['the_20jazz_20server_20version_201_2026_201_14',['[Programming documentation for the Jazz Server version &quot;1.26.1&quot;]',['../index.html',1,'']]],
+  ['the_20jazz_20server_20version_201_2027_201_14',['[Programming documentation for the Jazz Server version &quot;1.27.1&quot;]',['../index.html',1,'']]],
   ['timepoint_15',['TimePoint',['../namespacejazz__elements.html#aa7e5adf7a32b3080ea959153d2b6aee9',1,'jazz_elements']]],
   ['times_5fused_16',['times_used',['../structjazz__elements_1_1VolatileTransaction.html#a71406eb51c3f7d28888bb7374fae9287',1,'jazz_elements::VolatileTransaction']]],
   ['to_17',['to',['../structjazz__elements_1_1ParseStateTransition.html#aba6eecca8628176eb7608e6b7c204209',1,'jazz_elements::ParseStateTransition']]],
