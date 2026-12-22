@@ -10,6 +10,7 @@ var searchData=
   ['requester_7',['requester',['../structjazz__elements_1_1Socket.html#abf5c8e5573a3ab7d00162244888f0860',1,'jazz_elements::Socket']]],
   ['response_5fput_5ffail_8',['response_put_fail',['../namespacejazz__main.html#a8f301bae0aebe84fd12580831e960ec3',1,'jazz_main']]],
   ['response_5fput_5fok_9',['response_put_ok',['../namespacejazz__main.html#a1266718e0c60fa99cb934933e13f565f',1,'jazz_main']]],
-  ['rex_10',['rex',['../structjazz__elements_1_1ParseStateTransition.html#a788072c769b286087cd17f94316d85c4',1,'jazz_elements::ParseStateTransition']]],
-  ['rr_5fvalue_11',['rr_value',['../structjazz__core_1_1ApiQueryState.html#a4ad8de7a90f5ada896b61dcba1c4f6d3',1,'jazz_core::ApiQueryState']]]
+  ['revision_10',['revision',['../structjazz__core_1_1VectorStorage_1_1Manifest.html#a67d6d3e25e1e8edd637cd538e34442d1',1,'jazz_core::VectorStorage::Manifest']]],
+  ['rex_11',['rex',['../structjazz__elements_1_1ParseStateTransition.html#a788072c769b286087cd17f94316d85c4',1,'jazz_elements::ParseStateTransition']]],
+  ['rr_5fvalue_12',['rr_value',['../structjazz__core_1_1ApiQueryState.html#a4ad8de7a90f5ada896b61dcba1c4f6d3',1,'jazz_core::ApiQueryState']]]
 ];

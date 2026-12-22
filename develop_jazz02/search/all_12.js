@@ -16,9 +16,10 @@ var searchData=
   ['new_5ftuple_13',['new_tuple',['../classjazz__elements_1_1Tuple.html#a8eebf0494ee7dff51fbaddc5591ffac4',1,'jazz_elements::Tuple']]],
   ['new_5fvolatile_14',['new_volatile',['../classjazz__elements_1_1Volatile.html#a2d97243bf8bde445b451d5f453230268',1,'jazz_elements::Volatile']]],
   ['next_15',['next',['../structjazz__elements_1_1ParseNextStateLUT.html#a45d4f787ca5098671f2d6d3536bdd22e',1,'jazz_elements::ParseNextStateLUT']]],
-  ['node_20method_20reference_16',['Node Method Reference',['../classjazz__elements_1_1Volatile.html#autotoc_md22',1,'']]],
-  ['num_5fattributes_17',['num_attributes',['../structjazz__elements_1_1StaticBlockHeader.html#a7dc2553d57cfe560ae1990e96afd20e6',1,'jazz_elements::StaticBlockHeader::num_attributes'],['../structjazz__elements_1_1BlockHeader.html#ade1168fe2f507da3c64a90ef3d8f5e17',1,'jazz_elements::BlockHeader::num_attributes']]],
-  ['num_5fkeys_18',['num_keys',['../classjazz__elements_1_1ConfigFile.html#a002fadb3b1aa6a933a9bdb5907987b67',1,'jazz_elements::ConfigFile']]],
-  ['num_5fvisits_19',['num_visits',['../structjazz__elements_1_1VolatileTransaction.html#a58e0d57a8432b4586472b2e9c74ce6d7',1,'jazz_elements::VolatileTransaction']]],
-  ['num_5fwins_20',['num_wins',['../structjazz__elements_1_1VolatileTransaction.html#af8311af300abe9dd0f71d2b4409a9e5c',1,'jazz_elements::VolatileTransaction']]]
+  ['next_5fid_16',['next_id',['../structjazz__core_1_1VectorStorage_1_1Manifest.html#a0d62a7f936141a3375475eeb1cea5315',1,'jazz_core::VectorStorage::Manifest']]],
+  ['node_20method_20reference_17',['Node Method Reference',['../classjazz__elements_1_1Volatile.html#autotoc_md22',1,'']]],
+  ['num_5fattributes_18',['num_attributes',['../structjazz__elements_1_1StaticBlockHeader.html#a7dc2553d57cfe560ae1990e96afd20e6',1,'jazz_elements::StaticBlockHeader::num_attributes'],['../structjazz__elements_1_1BlockHeader.html#ade1168fe2f507da3c64a90ef3d8f5e17',1,'jazz_elements::BlockHeader::num_attributes']]],
+  ['num_5fkeys_19',['num_keys',['../classjazz__elements_1_1ConfigFile.html#a002fadb3b1aa6a933a9bdb5907987b67',1,'jazz_elements::ConfigFile']]],
+  ['num_5fvisits_20',['num_visits',['../structjazz__elements_1_1VolatileTransaction.html#a58e0d57a8432b4586472b2e9c74ce6d7',1,'jazz_elements::VolatileTransaction']]],
+  ['num_5fwins_21',['num_wins',['../structjazz__elements_1_1VolatileTransaction.html#af8311af300abe9dd0f71d2b4409a9e5c',1,'jazz_elements::VolatileTransaction']]]
 ];

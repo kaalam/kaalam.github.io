@@ -19,10 +19,11 @@ var searchData=
   ['p_5fpersisted_16',['p_persisted',['../classjazz__core_1_1BaseAPI.html#ac3c410c4d35475a3e19f4bfd030ab4de',1,'jazz_core::BaseAPI']]],
   ['p_5fprev_17',['p_prev',['../structjazz__elements_1_1VolatileTransaction.html#a5e3b5791d671b43addc1184e8e5729c6',1,'jazz_elements::VolatileTransaction']]],
   ['p_5froot_18',['p_root',['../structjazz__elements_1_1QueueEnt.html#acfc589e15c49a1d330cc1b15f720708d',1,'jazz_elements::QueueEnt']]],
-  ['p_5fvolatile_19',['p_volatile',['../classjazz__core_1_1BaseAPI.html#a1f2c1753a53a16f00c29a518e5322277',1,'jazz_core::BaseAPI']]],
-  ['parser_5fstate_5fswitch_20',['parser_state_switch',['../namespacejazz__core.html#a056d15bdb2a0c0c2d05e4b23d1b3f625',1,'jazz_core::parser_state_switch'],['../namespacejazz__elements.html#a9daaf364b79a6f24dca81b7b7c7102b3',1,'jazz_elements::parser_state_switch']]],
-  ['path_21',['path',['../structjazz__elements_1_1JazzLmdbOptions.html#a00a05f25116c1e5e5b6665afcf7bff4c',1,'jazz_elements::JazzLmdbOptions']]],
-  ['persisted_22',['PERSISTED',['../namespacejazz__main.html#a74ff457be971f30738df31df7bd704af',1,'jazz_main']]],
-  ['pipes_23',['pipes',['../classjazz__elements_1_1Channels.html#a022e668bbb3c713f345d3761cb8f8641',1,'jazz_elements::Channels']]],
-  ['priority_24',['priority',['../structjazz__elements_1_1VolatileTransaction.html#a36f588cae29f44dc2c717229fab33845',1,'jazz_elements::VolatileTransaction']]]
+  ['p_5fvectors_19',['p_vectors',['../structjazz__core_1_1VectorStorage_1_1CachedPage.html#a2163ebc67db47b9f8d38df8078f75816',1,'jazz_core::VectorStorage::CachedPage']]],
+  ['p_5fvolatile_20',['p_volatile',['../classjazz__core_1_1BaseAPI.html#a1f2c1753a53a16f00c29a518e5322277',1,'jazz_core::BaseAPI']]],
+  ['parser_5fstate_5fswitch_21',['parser_state_switch',['../namespacejazz__core.html#a056d15bdb2a0c0c2d05e4b23d1b3f625',1,'jazz_core::parser_state_switch'],['../namespacejazz__elements.html#a9daaf364b79a6f24dca81b7b7c7102b3',1,'jazz_elements::parser_state_switch']]],
+  ['path_22',['path',['../structjazz__elements_1_1JazzLmdbOptions.html#a00a05f25116c1e5e5b6665afcf7bff4c',1,'jazz_elements::JazzLmdbOptions']]],
+  ['persisted_23',['PERSISTED',['../namespacejazz__main.html#a74ff457be971f30738df31df7bd704af',1,'jazz_main']]],
+  ['pipes_24',['pipes',['../classjazz__elements_1_1Channels.html#a022e668bbb3c713f345d3761cb8f8641',1,'jazz_elements::Channels']]],
+  ['priority_25',['priority',['../structjazz__elements_1_1VolatileTransaction.html#a36f588cae29f44dc2c717229fab33845',1,'jazz_elements::VolatileTransaction']]]
 ];

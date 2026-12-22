@@ -25,5 +25,6 @@ var searchData=
   ['state_5ftr_22',['state_tr',['../namespacejazz__elements.html#abf7f8a2a4a05820362258adc46b5be3c',1,'jazz_elements::state_tr'],['../namespacejazz__core.html#a44b1cc841790f84ed0c9c284bea0af60',1,'jazz_core::state_tr']]],
   ['status_23',['status',['../structjazz__elements_1_1Transaction.html#a964e305c69ac42991cf3e6bfef4e5522',1,'jazz_elements::Transaction']]],
   ['stop_5fcheck_5f4_5fmatch_24',['stop_check_4_match',['../structjazz__elements_1_1StringBuffer.html#a4056d062ef9438589e77aefca08d8c60',1,'jazz_elements::StringBuffer']]],
-  ['storage_5fent_25',['storage_ent',['../classjazz__models_1_1SemSpace.html#a9d903d2c19b49ac85acb10b67952877d',1,'jazz_models::SemSpace']]]
+  ['storage_5fent_25',['storage_ent',['../classjazz__models_1_1SemSpace.html#a9d903d2c19b49ac85acb10b67952877d',1,'jazz_models::SemSpace']]],
+  ['storage_5flock_26',['storage_lock',['../classjazz__core_1_1VectorStorage.html#ae47e6060a7225dc14bd11c549a2fb35b',1,'jazz_core::VectorStorage']]]
 ];

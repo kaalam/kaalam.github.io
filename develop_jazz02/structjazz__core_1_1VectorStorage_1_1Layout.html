@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Jazz 1.26.+: jazz_bebop::TensorType Struct Reference</title>
+<title>Jazz 1.26.+: jazz_core::VectorStorage::Layout Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -70,40 +70,33 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="namespacejazz__bebop.html">jazz_bebop</a></li><li class="navelem"><a class="el" href="structjazz__bebop_1_1TensorType.html">TensorType</a></li>  </ul>
+<li class="navelem"><a class="el" href="namespacejazz__core.html">jazz_core</a></li><li class="navelem"><a class="el" href="classjazz__core_1_1VectorStorage.html">VectorStorage</a></li><li class="navelem"><a class="el" href="structjazz__core_1_1VectorStorage_1_1Layout.html">Layout</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#pub-attribs">Data Fields</a>  </div>
-  <div class="headertitle"><div class="title">jazz_bebop::TensorType Struct Reference</div></div>
+  <div class="headertitle"><div class="title">jazz_core::VectorStorage::Layout Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>A type definition for tensors across all the technologies: Jazz native, ONNX protocol buffer and ONNX runtime.  
- <a href="structjazz__bebop_1_1TensorType.html#details">More...</a></p>
-
-<p><code>#include &lt;<a class="el" href="opcodes_8h_source.html">opcodes.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
-<tr class="memitem:a1eb5159b9f66957891d3de8dd45d5030" id="r_a1eb5159b9f66957891d3de8dd45d5030"><td class="memItemLeft" align="right" valign="top"><a id="a1eb5159b9f66957891d3de8dd45d5030" name="a1eb5159b9f66957891d3de8dd45d5030"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>jazz_type</b></td></tr>
-<tr class="memdesc:a1eb5159b9f66957891d3de8dd45d5030"><td class="mdescLeft">&#160;</td><td class="mdescRight">The Jazz native type. <br /></td></tr>
-<tr class="separator:a1eb5159b9f66957891d3de8dd45d5030"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1aed3756c84555afa7659dac5fc7e587" id="r_a1aed3756c84555afa7659dac5fc7e587"><td class="memItemLeft" align="right" valign="top"><a id="a1aed3756c84555afa7659dac5fc7e587" name="a1aed3756c84555afa7659dac5fc7e587"></a>
-onnx::TensorProto::DataType&#160;</td><td class="memItemRight" valign="bottom"><b>onnx_proto_type</b></td></tr>
-<tr class="memdesc:a1aed3756c84555afa7659dac5fc7e587"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ONNX protocol buffer type. <br /></td></tr>
-<tr class="separator:a1aed3756c84555afa7659dac5fc7e587"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5a624c96c3f64107dbe0b95c81ec608e" id="r_a5a624c96c3f64107dbe0b95c81ec608e"><td class="memItemLeft" align="right" valign="top"><a id="a5a624c96c3f64107dbe0b95c81ec608e" name="a5a624c96c3f64107dbe0b95c81ec608e"></a>
-ONNXTensorElementDataType&#160;</td><td class="memItemRight" valign="bottom"><b>onnx_rt_type</b></td></tr>
-<tr class="memdesc:a5a624c96c3f64107dbe0b95c81ec608e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ONNX runtime type. <br /></td></tr>
-<tr class="separator:a5a624c96c3f64107dbe0b95c81ec608e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86778150c474ee2f8ee2ea616930a334" id="r_a86778150c474ee2f8ee2ea616930a334"><td class="memItemLeft" align="right" valign="top"><a id="a86778150c474ee2f8ee2ea616930a334" name="a86778150c474ee2f8ee2ea616930a334"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>cell_type</b></td></tr>
+<tr class="memdesc:a86778150c474ee2f8ee2ea616930a334"><td class="mdescLeft">&#160;</td><td class="mdescRight">CELL_TYPE_SINGLE or CELL_TYPE_BFLOAT16. <br /></td></tr>
+<tr class="separator:a86778150c474ee2f8ee2ea616930a334"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59615dc565361aa023c61c5ecca97cd1" id="r_a59615dc565361aa023c61c5ecca97cd1"><td class="memItemLeft" align="right" valign="top"><a id="a59615dc565361aa023c61c5ecca97cd1" name="a59615dc565361aa023c61c5ecca97cd1"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>embedding_blocks</b></td></tr>
+<tr class="memdesc:a59615dc565361aa023c61c5ecca97cd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of 512-element units per embedding. <br /></td></tr>
+<tr class="separator:a59615dc565361aa023c61c5ecca97cd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a981c2012d285179f98d41f8465ad57e9" id="r_a981c2012d285179f98d41f8465ad57e9"><td class="memItemLeft" align="right" valign="top"><a id="a981c2012d285179f98d41f8465ad57e9" name="a981c2012d285179f98d41f8465ad57e9"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>vectors_per_block</b></td></tr>
+<tr class="memdesc:a981c2012d285179f98d41f8465ad57e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of rows allocated in one page. <br /></td></tr>
+<tr class="separator:a981c2012d285179f98d41f8465ad57e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A type definition for tensors across all the technologies: Jazz native, ONNX protocol buffer and ONNX runtime. </p>
-</div><hr/>The documentation for this struct was generated from the following file:<ul>
-<li><a class="el" href="opcodes_8h_source.html">opcodes.h</a></li>
+<hr/>The documentation for this struct was generated from the following file:<ul>
+<li><a class="el" href="vector__db_8h_source.html">vector_db.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- footer.html -->

@@ -1,7 +1,7 @@
 var searchData=
 [
   ['data_5fstart_0',['data_start',['../structjazz__elements_1_1ItemHeader.html#a327442ae9113fe6f91281a1cd38e1f9b',1,'jazz_elements::ItemHeader']]],
-  ['dataspace_1',['dataspace',['../classjazz__models_1_1DataSpace.html#a7525df5d1cbe2f72dbaae5ac6cc39dc8',1,'jazz_models::DataSpace::DataSpace()'],['../classjazz__models_1_1DataSpace.html',1,'jazz_models::DataSpace']]],
+  ['dataspace_1',['dataspace',['../classjazz__models_1_1DataSpace.html',1,'jazz_models::DataSpace'],['../classjazz__models_1_1DataSpace.html#a7525df5d1cbe2f72dbaae5ac6cc39dc8',1,'jazz_models::DataSpace::DataSpace()']]],
   ['dbi_5fexists_2',['dbi_exists',['../classjazz__elements_1_1Persisted.html#a5104a3e688c07889e9e9528ba6404e33',1,'jazz_elements::Persisted']]],
   ['dbimap_3',['DBImap',['../namespacejazz__elements.html#a7f6eee0c7c6922427d8c02191bbb9686',1,'jazz_elements']]],
   ['debug_5fput_4',['debug_put',['../classjazz__elements_1_1ConfigFile.html#a36b12b7f63e74fceb42ab04f347b05f8',1,'jazz_elements::ConfigFile']]],
@@ -25,8 +25,9 @@ var searchData=
   ['dev_5fnull_22',['dev_null',['../namespacejazz__elements.html#ae82d633679f8087a5b8dc3a8776b3d9f',1,'jazz_elements']]],
   ['diagram_23',['Jazz Modules Diagram',['../index.html#jazz_mods',1,'']]],
   ['dim_24',['dim',['../structjazz__elements_1_1ItemHeader.html#a6ced5026e75f982993bcc181f09cc3b8',1,'jazz_elements::ItemHeader::dim'],['../structjazz__elements_1_1TensorDim.html#a0c68e45ee5af23f5041bca88a3b32137',1,'jazz_elements::TensorDim::dim']]],
-  ['dimensions_25',['dimensions',['../namespacejazz__elements.html#a0cf11bc676708918ed9b3508ece2aa77',1,'jazz_elements::Dimensions'],['../classjazz__elements_1_1Kind.html#ad85b82e1401955777bbe02992fab3e74',1,'jazz_elements::Kind::dimensions()']]],
+  ['dimensions_25',['dimensions',['../classjazz__elements_1_1Kind.html#ad85b82e1401955777bbe02992fab3e74',1,'jazz_elements::Kind::dimensions()'],['../namespacejazz__elements.html#a0cf11bc676708918ed9b3508ece2aa77',1,'jazz_elements::Dimensions']]],
   ['dimensions_20are_20defined_26',['How dimensions are defined.',['../classjazz__elements_1_1Kind.html#autotoc_md18',1,'']]],
   ['documentation_20for_20the_20jazz_20server_20version_201_2027_201_27',['[Programming documentation for the Jazz Server version &quot;1.27.1&quot;]',['../index.html',1,'']]],
-  ['done_5fpointer_5fto_5fblock_28',['done_pointer_to_block',['../classjazz__elements_1_1Persisted.html#a182a6c4b238e672b2ff2ab1b9c01974a',1,'jazz_elements::Persisted']]]
+  ['done_5fpointer_5fto_5fblock_28',['done_pointer_to_block',['../classjazz__elements_1_1Persisted.html#a182a6c4b238e672b2ff2ab1b9c01974a',1,'jazz_elements::Persisted']]],
+  ['dotkernels_29',['DotKernels',['../structjazz__core_1_1VectorDB_1_1DotKernels.html',1,'jazz_core::VectorDB']]]
 ];

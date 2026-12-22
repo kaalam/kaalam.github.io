@@ -43,6 +43,7 @@ var searchData=
   ['ptensortypes_40',['pTensorTypes',['../namespacejazz__core.html#a2312b1cacfd921e0db2af1a5d5f6b213',1,'jazz_core']]],
   ['ptransaction_41',['pTransaction',['../namespacejazz__elements.html#a3ef76aca99379bae1f286a62869de040',1,'jazz_elements']]],
   ['ptuple_42',['pTuple',['../namespacejazz__elements.html#a07b590209f1036d836732e9a3370e50e',1,'jazz_elements']]],
-  ['pvolatile_43',['pVolatile',['../namespacejazz__elements.html#ad5752b95c261e1ccd5e0e86cc30e0ffb',1,'jazz_elements']]],
-  ['pvolatiletransaction_44',['pVolatileTransaction',['../namespacejazz__elements.html#a4ca32a12a6e32f3c76f9268f1cad14b2',1,'jazz_elements']]]
+  ['pvectordb_43',['pVectorDB',['../namespacejazz__core.html#ac76b79531c49c620a9827d6ff3eefa05',1,'jazz_core']]],
+  ['pvolatile_44',['pVolatile',['../namespacejazz__elements.html#ad5752b95c261e1ccd5e0e86cc30e0ffb',1,'jazz_elements']]],
+  ['pvolatiletransaction_45',['pVolatileTransaction',['../namespacejazz__elements.html#a4ca32a12a6e32f3c76f9268f1cad14b2',1,'jazz_elements']]]
 ];
