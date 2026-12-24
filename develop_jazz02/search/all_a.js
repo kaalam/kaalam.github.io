@@ -22,11 +22,16 @@ var searchData=
   ['find_5fnas_5fin_5ftensor_19',['find_NAs_in_tensor',['../classjazz__elements_1_1Block.html#ae9bc8c5a8a015bcad22d01b219c845f5',1,'jazz_elements::Block']]],
   ['findprocessidbyname_20',['FindProcessIdByName',['../namespacejazz__elements.html#ad3fcdaf6929f0360f2388eaa7561e1b8',1,'jazz_elements']]],
   ['flags_21',['flags',['../structjazz__elements_1_1JazzLmdbOptions.html#a7f6b652268b6efd0f1fa4ef23fe59639',1,'jazz_elements::JazzLmdbOptions']]],
-  ['for_20reference_3a_22',['For reference:',['../classjazz__elements_1_1Persisted.html#autotoc_md19',1,'']]],
-  ['for_20the_20jazz_20server_20version_201_2027_201_23',['[Programming documentation for the Jazz Server version &quot;1.27.1&quot;]',['../index.html',1,'']]],
-  ['forward_5fdel_24',['forward_del',['../classjazz__elements_1_1Channels.html#a082b33890530767388dd9d06f1d4c132',1,'jazz_elements::Channels']]],
-  ['forward_5fget_25',['forward_get',['../classjazz__elements_1_1Channels.html#ac515ab4d7ec1a87b86ca73d6bec1fd43',1,'jazz_elements::Channels']]],
-  ['forward_5fput_26',['forward_put',['../classjazz__elements_1_1Channels.html#a81114b0434791a91dd047322a5ad0afc',1,'jazz_elements::Channels']]],
-  ['from_27',['from',['../structjazz__elements_1_1ParseStateTransition.html#a6f3a96c757ab94568072adf54b5a9fbc',1,'jazz_elements::ParseStateTransition']]],
-  ['from_5fhex_28',['from_hex',['../classjazz__elements_1_1Container.html#a9dc5465894081c7e91ec1489122d6cfb',1,'jazz_elements::Container']]]
+  ['float32_22',['float32',['../structjazz__core_1_1VectorDB_1_1DotKernels.html#a36d4da8f729a7cfae943babe0873d93f',1,'jazz_core::VectorDB::DotKernels']]],
+  ['float32_5fbackend_23',['float32_backend',['../classjazz__core_1_1CpuMagic.html#a568d6db4199437b08cd8e9e7c33f1e48',1,'jazz_core::CpuMagic']]],
+  ['float32dotproduct_24',['Float32DotProduct',['../classjazz__core_1_1CpuMagic.html#a98a98ff5f101f8cd8b4c6d762290a4f6',1,'jazz_core::CpuMagic']]],
+  ['fma_25',['fma',['../structjazz__core_1_1CpuMagic_1_1Features.html#a06834b80d26f4f20f908845d7b46ddf3',1,'jazz_core::CpuMagic::Features']]],
+  ['for_20reference_3a_26',['For reference:',['../classjazz__elements_1_1Persisted.html#autotoc_md19',1,'']]],
+  ['for_20the_20jazz_20server_20version_201_2027_201_27',['[Programming documentation for the Jazz Server version &quot;1.27.1&quot;]',['../index.html',1,'']]],
+  ['format_5fversion_28',['format_version',['../classjazz__core_1_1VectorStorage.html#a8957680cc13576d02bbf067aa668192d',1,'jazz_core::VectorStorage::FORMAT_VERSION'],['../structjazz__core_1_1VectorStorage_1_1Manifest.html#acab867d3a1c79cf717f3da8068cb3c9d',1,'jazz_core::VectorStorage::Manifest::format_version']]],
+  ['forward_5fdel_29',['forward_del',['../classjazz__elements_1_1Channels.html#a082b33890530767388dd9d06f1d4c132',1,'jazz_elements::Channels']]],
+  ['forward_5fget_30',['forward_get',['../classjazz__elements_1_1Channels.html#ac515ab4d7ec1a87b86ca73d6bec1fd43',1,'jazz_elements::Channels']]],
+  ['forward_5fput_31',['forward_put',['../classjazz__elements_1_1Channels.html#a81114b0434791a91dd047322a5ad0afc',1,'jazz_elements::Channels']]],
+  ['from_32',['from',['../structjazz__elements_1_1ParseStateTransition.html#a6f3a96c757ab94568072adf54b5a9fbc',1,'jazz_elements::ParseStateTransition']]],
+  ['from_5fhex_33',['from_hex',['../classjazz__elements_1_1Container.html#a9dc5465894081c7e91ec1489122d6cfb',1,'jazz_elements::Container']]]
 ];

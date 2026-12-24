@@ -79,17 +79,24 @@ $(function() {
   <div class="headertitle"><div class="title">jazz_core::VectorStorage::Manifest Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Persistent database descriptor stored in the manifest Tuple.  
+ <a href="structjazz__core_1_1VectorStorage_1_1Manifest.html#details">More...</a></p>
+
+<p><code>#include &lt;<a class="el" href="vector__db_8h_source.html">vector_db.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
 <tr class="memitem:acab867d3a1c79cf717f3da8068cb3c9d" id="r_acab867d3a1c79cf717f3da8068cb3c9d"><td class="memItemLeft" align="right" valign="top"><a id="acab867d3a1c79cf717f3da8068cb3c9d" name="acab867d3a1c79cf717f3da8068cb3c9d"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>format_version</b></td></tr>
+<tr class="memdesc:acab867d3a1c79cf717f3da8068cb3c9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Storage format version recorded with the database. <br /></td></tr>
 <tr class="separator:acab867d3a1c79cf717f3da8068cb3c9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc4d2d1eec0a16f66236b1d59c628a09" id="r_adc4d2d1eec0a16f66236b1d59c628a09"><td class="memItemLeft" align="right" valign="top"><a id="adc4d2d1eec0a16f66236b1d59c628a09" name="adc4d2d1eec0a16f66236b1d59c628a09"></a>
 <a class="el" href="structjazz__core_1_1VectorStorage_1_1Layout.html">Layout</a>&#160;</td><td class="memItemRight" valign="bottom"><b>layout</b></td></tr>
+<tr class="memdesc:adc4d2d1eec0a16f66236b1d59c628a09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Embedding type and page dimensions recorded at creation. <br /></td></tr>
 <tr class="separator:adc4d2d1eec0a16f66236b1d59c628a09"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0d62a7f936141a3375475eeb1cea5315" id="r_a0d62a7f936141a3375475eeb1cea5315"><td class="memItemLeft" align="right" valign="top"><a id="a0d62a7f936141a3375475eeb1cea5315" name="a0d62a7f936141a3375475eeb1cea5315"></a>
-Id&#160;</td><td class="memItemRight" valign="bottom"><b>next_id</b></td></tr>
+<a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a>&#160;</td><td class="memItemRight" valign="bottom"><b>next_id</b></td></tr>
 <tr class="memdesc:a0d62a7f936141a3375475eeb1cea5315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upper bound for reserved IDs, including holes and tombstones. <br /></td></tr>
 <tr class="separator:a0d62a7f936141a3375475eeb1cea5315"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a67d6d3e25e1e8edd637cd538e34442d1" id="r_a67d6d3e25e1e8edd637cd538e34442d1"><td class="memItemLeft" align="right" valign="top"><a id="a67d6d3e25e1e8edd637cd538e34442d1" name="a67d6d3e25e1e8edd637cd538e34442d1"></a>
@@ -97,7 +104,9 @@ uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>revision</b></td>
 <tr class="memdesc:a67d6d3e25e1e8edd637cd538e34442d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes before a mutation can publish a new page. <br /></td></tr>
 <tr class="separator:a67d6d3e25e1e8edd637cd538e34442d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<hr/>The documentation for this struct was generated from the following file:<ul>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Persistent database descriptor stored in the manifest Tuple. </p>
+</div><hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="vector__db_8h_source.html">vector_db.h</a></li>
 </ul>
 </div><!-- contents -->

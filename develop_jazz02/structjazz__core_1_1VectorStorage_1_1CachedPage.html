@@ -80,9 +80,16 @@ $(function() {
   <div class="headertitle"><div class="title">jazz_core::VectorStorage::CachedPage Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Owns an immutable page transaction and aliases its child blocks.  
+ <a href="structjazz__core_1_1VectorStorage_1_1CachedPage.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:aa13bb5008db7b0284cc5eaba23dad78c" id="r_aa13bb5008db7b0284cc5eaba23dad78c"><td class="memItemLeft" align="right" valign="top"><a id="aa13bb5008db7b0284cc5eaba23dad78c" name="aa13bb5008db7b0284cc5eaba23dad78c"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>CachedPage</b> ()</td></tr>
+<tr class="memdesc:aa13bb5008db7b0284cc5eaba23dad78c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an empty cache entry. <br /></td></tr>
+<tr class="separator:aa13bb5008db7b0284cc5eaba23dad78c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a280b06b95e15e8edcb10f8667318308d" id="r_a280b06b95e15e8edcb10f8667318308d"><td class="memItemLeft" align="right" valign="top"><a id="a280b06b95e15e8edcb10f8667318308d" name="a280b06b95e15e8edcb10f8667318308d"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~CachedPage</b> ()</td></tr>
 <tr class="memdesc:a280b06b95e15e8edcb10f8667318308d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release p_txn through p_txn-&gt;p_owner. <br /></td></tr>
@@ -92,16 +99,20 @@ Public Member Functions</h2></td></tr>
 Data Fields</h2></td></tr>
 <tr class="memitem:aafaa1c2f3ce0ae2fe4be6c41e11383d9" id="r_aafaa1c2f3ce0ae2fe4be6c41e11383d9"><td class="memItemLeft" align="right" valign="top"><a id="aafaa1c2f3ce0ae2fe4be6c41e11383d9" name="aafaa1c2f3ce0ae2fe4be6c41e11383d9"></a>
 <a class="el" href="namespacejazz__elements.html#a3ef76aca99379bae1f286a62869de040">pTransaction</a>&#160;</td><td class="memItemRight" valign="bottom"><b>p_txn</b> = nullptr</td></tr>
+<tr class="memdesc:aafaa1c2f3ce0ae2fe4be6c41e11383d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Owned transaction containing the page Tuple. <br /></td></tr>
 <tr class="separator:aafaa1c2f3ce0ae2fe4be6c41e11383d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2163ebc67db47b9f8d38df8078f75816" id="r_a2163ebc67db47b9f8d38df8078f75816"><td class="memItemLeft" align="right" valign="top"><a id="a2163ebc67db47b9f8d38df8078f75816" name="a2163ebc67db47b9f8d38df8078f75816"></a>
 const <a class="el" href="classjazz__elements_1_1Block.html">Block</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>p_vectors</b> = nullptr</td></tr>
-<tr class="memdesc:a2163ebc67db47b9f8d38df8078f75816"><td class="mdescLeft">&#160;</td><td class="mdescRight">Child aliases of the page Tuple. <br /></td></tr>
+<tr class="memdesc:a2163ebc67db47b9f8d38df8078f75816"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borrowed embeddings block in the page Tuple. <br /></td></tr>
 <tr class="separator:a2163ebc67db47b9f8d38df8078f75816"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9f46fe0096b7929d1ff158982c02a00f" id="r_a9f46fe0096b7929d1ff158982c02a00f"><td class="memItemLeft" align="right" valign="top"><a id="a9f46fe0096b7929d1ff158982c02a00f" name="a9f46fe0096b7929d1ff158982c02a00f"></a>
 const <a class="el" href="classjazz__elements_1_1Block.html">Block</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>p_live</b> = nullptr</td></tr>
+<tr class="memdesc:a9f46fe0096b7929d1ff158982c02a00f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borrowed row liveness block in the page Tuple. <br /></td></tr>
 <tr class="separator:a9f46fe0096b7929d1ff158982c02a00f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<hr/>The documentation for this struct was generated from the following file:<ul>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Owns an immutable page transaction and aliases its child blocks. </p>
+</div><hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="vector__db_8h_source.html">vector_db.h</a></li>
 </ul>
 </div><!-- contents -->

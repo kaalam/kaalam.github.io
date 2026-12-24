@@ -7,7 +7,7 @@ var searchData=
   ['ent_5fhash_4',['ent_hash',['../structjazz__elements_1_1EntityKeyHash.html#a5ae3ac7b78d76b015c53b5646617f638',1,'jazz_elements::EntityKeyHash']]],
   ['enter_5fread_5',['enter_read',['../classjazz__elements_1_1Container.html#a45e76af56668d82e2adc1df39663859c',1,'jazz_elements::Container']]],
   ['enter_5fwrite_6',['enter_write',['../classjazz__elements_1_1Container.html#a871986bc8109d9bd4ac8d9602a7ab301',1,'jazz_elements::Container']]],
-  ['entity_7',['entity',['../structjazz__core_1_1ApiQueryState.html#a49a35fa710650ba1a442137295c4f7e5',1,'jazz_core::ApiQueryState::entity'],['../structjazz__elements_1_1Locator.html#a93a107138ee85ae1d91d6bf5af3a1b7e',1,'jazz_elements::Locator::entity']]],
+  ['entity_7',['entity',['../structjazz__core_1_1ApiQueryState.html#a49a35fa710650ba1a442137295c4f7e5',1,'jazz_core::ApiQueryState::entity'],['../classjazz__core_1_1VectorStorage.html#ab6f6e0e81f22191ffd06157d4317215e',1,'jazz_core::VectorStorage::entity'],['../structjazz__elements_1_1Locator.html#a93a107138ee85ae1d91d6bf5af3a1b7e',1,'jazz_elements::Locator::entity']]],
   ['entitykeyhash_8',['EntityKeyHash',['../structjazz__elements_1_1EntityKeyHash.html',1,'jazz_elements']]],
   ['entkeyvolxctmap_9',['EntKeyVolXctMap',['../namespacejazz__elements.html#ad43e3c323e207d8cb3bf3b7df368357f',1,'jazz_elements']]],
   ['env_5fset_5fmapsize_10',['env_set_mapsize',['../structjazz__elements_1_1JazzLmdbOptions.html#aa1ffbef95e961f6f2b4839663833df04',1,'jazz_elements::JazzLmdbOptions']]],

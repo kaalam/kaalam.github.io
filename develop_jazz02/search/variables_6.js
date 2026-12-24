@@ -10,5 +10,8 @@ var searchData=
   ['file_5fname_7',['file_name',['../classjazz__elements_1_1Logger.html#a4d787c78ad25b3fbc78ddeaece61a566',1,'jazz_elements::Logger']]],
   ['filesystem_5froot_8',['filesystem_root',['../classjazz__elements_1_1Channels.html#a23e90d845d51ed83756c4316a2bc085f',1,'jazz_elements::Channels']]],
   ['flags_9',['flags',['../structjazz__elements_1_1JazzLmdbOptions.html#a7f6b652268b6efd0f1fa4ef23fe59639',1,'jazz_elements::JazzLmdbOptions']]],
-  ['from_10',['from',['../structjazz__elements_1_1ParseStateTransition.html#a6f3a96c757ab94568072adf54b5a9fbc',1,'jazz_elements::ParseStateTransition']]]
+  ['float32_10',['float32',['../structjazz__core_1_1VectorDB_1_1DotKernels.html#a36d4da8f729a7cfae943babe0873d93f',1,'jazz_core::VectorDB::DotKernels']]],
+  ['fma_11',['fma',['../structjazz__core_1_1CpuMagic_1_1Features.html#a06834b80d26f4f20f908845d7b46ddf3',1,'jazz_core::CpuMagic::Features']]],
+  ['format_5fversion_12',['format_version',['../structjazz__core_1_1VectorStorage_1_1Manifest.html#acab867d3a1c79cf717f3da8068cb3c9d',1,'jazz_core::VectorStorage::Manifest::format_version'],['../classjazz__core_1_1VectorStorage.html#a8957680cc13576d02bbf067aa668192d',1,'jazz_core::VectorStorage::FORMAT_VERSION']]],
+  ['from_13',['from',['../structjazz__elements_1_1ParseStateTransition.html#a6f3a96c757ab94568072adf54b5a9fbc',1,'jazz_elements::ParseStateTransition']]]
 ];

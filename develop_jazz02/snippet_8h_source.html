@@ -116,7 +116,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;src/jazz_core/opcodes.h&quot;</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;src/jazz_core/weights.h&quot;</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#if defined CATCH_TEST</span></div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#ifndef INCLUDED_JAZZ_CATCH2</span></div>
@@ -128,8 +128,8 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#ifndef INCLUDED_JAZZ_BEBOP_SNIPPET</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#define INCLUDED_JAZZ_BEBOP_SNIPPET</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#ifndef INCLUDED_JAZZ_CORE_SNIPPET</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#define INCLUDED_JAZZ_CORE_SNIPPET</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">//TODO: Synchronize http://localhost:8888/jazz_reference/api_ref_core.html (Erase this only when Core is done.)</span></div>
@@ -178,8 +178,8 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="preprocessor">#define SNIP_INDEX_SOURCE       6                       </span></div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="preprocessor">#define SNIP_INDEX_WRITES       7                       </span></div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="preprocessor">#define BLOCK_ATTRIB_SNIPSTATE  (BLOCK_ATTRIB_BASE_BOP + 1)     </span></div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="preprocessor">#define BLOCK_ATTRIB_SNIPVERS   (BLOCK_ATTRIB_BASE_BOP + 2)     </span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="preprocessor">#define BLOCK_ATTRIB_SNIPSTATE  (BLOCK_ATTRIB_BASE_CORE + 1)        </span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="preprocessor">#define BLOCK_ATTRIB_SNIPVERS   (BLOCK_ATTRIB_BASE_CORE + 2)        </span></div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="namespacejazz__core.html#a971f0d5e07082b217c7b0e9be8bdefd6">  123</a></span><span class="keyword">typedef</span> std::vector&lt;String&gt; <a class="code hl_typedef" href="namespacejazz__core.html#a971f0d5e07082b217c7b0e9be8bdefd6">SnippetText</a>;</div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno"><a class="line" href="namespacejazz__core.html#a8cff5ccfa1b79ab82b99aae67088935a">  124</a></span><span class="keyword">typedef</span> <a class="code hl_typedef" href="namespacejazz__core.html#a971f0d5e07082b217c7b0e9be8bdefd6">SnippetText</a> *<a class="code hl_typedef" href="namespacejazz__core.html#a8cff5ccfa1b79ab82b99aae67088935a">pSnippetText</a>;              </div>
@@ -203,7 +203,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>} <span class="comment">// namespace jazz_core</span></div>
 <div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span> </div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span><span class="preprocessor">#endif </span><span class="comment">// ifndef INCLUDED_JAZZ_BEBOP_SNIPPET</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span><span class="preprocessor">#endif </span><span class="comment">// ifndef INCLUDED_JAZZ_CORE_SNIPPET</span></div>
 <div class="ttc" id="aclassjazz__core_1_1Snippet_html"><div class="ttname"><a href="classjazz__core_1_1Snippet.html">jazz_core::Snippet</a></div><div class="ttdoc">Snippet: A code snippet and the ancestor of Concept.</div><div class="ttdef"><b>Definition</b> snippet.h:175</div></div>
 <div class="ttc" id="aclassjazz__core_1_1Snippet_html_a19be85a10002c6e885896296da5adf5a"><div class="ttname"><a href="classjazz__core_1_1Snippet.html#a19be85a10002c6e885896296da5adf5a">jazz_core::Snippet::get_object</a></div><div class="ttdeci">void * get_object()</div><div class="ttdef"><b>Definition</b> snippet.cpp:133</div></div>
 <div class="ttc" id="aclassjazz__core_1_1Snippet_html_a410834183e63a85030f9dc10532b0634"><div class="ttname"><a href="classjazz__core_1_1Snippet.html#a410834183e63a85030f9dc10532b0634">jazz_core::Snippet::get_state</a></div><div class="ttdeci">int get_state()</div><div class="ttdef"><b>Definition</b> snippet.cpp:54</div></div>

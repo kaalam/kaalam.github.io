@@ -93,12 +93,16 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Data Structures</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjazz__core_1_1VectorStorage_1_1Address.html">Address</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Location of a vector slot within the page layout.  <a href="structjazz__core_1_1VectorStorage_1_1Address.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjazz__core_1_1VectorStorage_1_1CachedPage.html">CachedPage</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Owns an immutable page transaction and aliases its child blocks.  <a href="structjazz__core_1_1VectorStorage_1_1CachedPage.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjazz__core_1_1VectorStorage_1_1Layout.html">Layout</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fixed embedding type and page dimensions for a database.  <a href="structjazz__core_1_1VectorStorage_1_1Layout.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structjazz__core_1_1VectorStorage_1_1Manifest.html">Manifest</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Persistent database descriptor stored in the manifest Tuple.  <a href="structjazz__core_1_1VectorStorage_1_1Manifest.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage_1_1PageView.html">PageView</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pins an immutable page obtained from the Container.  <a href="classjazz__core_1_1VectorStorage_1_1PageView.html#details">More...</a><br /></td></tr>
@@ -111,36 +115,43 @@ Data Structures</h2></td></tr>
 Public Types</h2></td></tr>
 <tr class="memitem:a35dc91b8c20718bc14d5c3fe688afa05" id="r_a35dc91b8c20718bc14d5c3fe688afa05"><td class="memItemLeft" align="right" valign="top"><a id="a35dc91b8c20718bc14d5c3fe688afa05" name="a35dc91b8c20718bc14d5c3fe688afa05"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>Id</b> = uint64_t</td></tr>
+<tr class="memdesc:a35dc91b8c20718bc14d5c3fe688afa05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable vector ID, assigned in increasing order and never reused. <br /></td></tr>
 <tr class="separator:a35dc91b8c20718bc14d5c3fe688afa05"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a011342530f0f2725b30f998a5a0845ce" id="r_a011342530f0f2725b30f998a5a0845ce"><td class="memItemLeft" align="right" valign="top"><a id="a011342530f0f2725b30f998a5a0845ce" name="a011342530f0f2725b30f998a5a0845ce"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>PageId</b> = uint64_t</td></tr>
+<tr class="memdesc:a011342530f0f2725b30f998a5a0845ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zero-based index of a page within the database. <br /></td></tr>
 <tr class="separator:a011342530f0f2725b30f998a5a0845ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ae441d744f59dbee60e5ab1fe1cf6d270" id="r_ae441d744f59dbee60e5ab1fe1cf6d270"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#ae441d744f59dbee60e5ab1fe1cf6d270">VectorStorage</a> (<a class="el" href="classjazz__elements_1_1Container.html">Container</a> &amp;backing, const <a class="el" href="structjazz__elements_1_1Locator.html">Locator</a> &amp;entity, size_t cache_pages)</td></tr>
+<tr class="memitem:ae441d744f59dbee60e5ab1fe1cf6d270" id="r_ae441d744f59dbee60e5ab1fe1cf6d270"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#ae441d744f59dbee60e5ab1fe1cf6d270">VectorStorage</a> (<a class="el" href="classjazz__elements_1_1Container.html">Container</a> &amp;<a class="el" href="classjazz__core_1_1VectorStorage.html#a016426f4e05e11c7314e66e502009876">backing</a>, const <a class="el" href="structjazz__elements_1_1Locator.html">Locator</a> &amp;<a class="el" href="classjazz__core_1_1VectorStorage.html#ab6f6e0e81f22191ffd06157d4317215e">entity</a>, size_t <a class="el" href="classjazz__core_1_1VectorStorage.html#aa2ee0d04790cbbd63a2b279d662d9981">cache_pages</a>)</td></tr>
+<tr class="memdesc:ae441d744f59dbee60e5ab1fe1cf6d270"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind storage to a backend entity.  <br /></td></tr>
 <tr class="separator:ae441d744f59dbee60e5ab1fe1cf6d270"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0e6140a64b06040e18511ad7db14247" id="r_ac0e6140a64b06040e18511ad7db14247"><td class="memItemLeft" align="right" valign="top"><a id="ac0e6140a64b06040e18511ad7db14247" name="ac0e6140a64b06040e18511ad7db14247"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~VectorStorage</b> ()</td></tr>
+<tr class="memdesc:ac0e6140a64b06040e18511ad7db14247"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release the storage's references to cached pages. <br /></td></tr>
+<tr class="separator:ac0e6140a64b06040e18511ad7db14247"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8ecdbdd0c545092b66b1a846ac15014b" id="r_a8ecdbdd0c545092b66b1a846ac15014b"><td class="memItemLeft" align="right" valign="top"><a id="a8ecdbdd0c545092b66b1a846ac15014b" name="a8ecdbdd0c545092b66b1a846ac15014b"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>VectorStorage</b> (const <a class="el" href="classjazz__core_1_1VectorStorage.html">VectorStorage</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a8ecdbdd0c545092b66b1a846ac15014b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Storage instances cannot be copied. <br /></td></tr>
 <tr class="separator:a8ecdbdd0c545092b66b1a846ac15014b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c01566b6f8b276d6ceacd76071548c8" id="r_a2c01566b6f8b276d6ceacd76071548c8"><td class="memItemLeft" align="right" valign="top"><a id="a2c01566b6f8b276d6ceacd76071548c8" name="a2c01566b6f8b276d6ceacd76071548c8"></a>
 <a class="el" href="classjazz__core_1_1VectorStorage.html">VectorStorage</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="classjazz__core_1_1VectorStorage.html">VectorStorage</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a2c01566b6f8b276d6ceacd76071548c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Storage instances cannot be copied. <br /></td></tr>
 <tr class="separator:a2c01566b6f8b276d6ceacd76071548c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a69570607f1a5c23c2c3f41b59929d80d" id="r_a69570607f1a5c23c2c3f41b59929d80d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a69570607f1a5c23c2c3f41b59929d80d">create</a> (const <a class="el" href="structjazz__core_1_1VectorStorage_1_1Layout.html">Layout</a> &amp;layout)</td></tr>
 <tr class="memdesc:a69570607f1a5c23c2c3f41b59929d80d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new entity and manifest using the backing Container.  <br /></td></tr>
 <tr class="separator:a69570607f1a5c23c2c3f41b59929d80d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1fef7661682b3195b50ad323faa84603" id="r_a1fef7661682b3195b50ad323faa84603"><td class="memItemLeft" align="right" valign="top"><a id="a1fef7661682b3195b50ad323faa84603" name="a1fef7661682b3195b50ad323faa84603"></a>
-<a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>open</b> ()</td></tr>
-<tr class="memdesc:a1fef7661682b3195b50ad323faa84603"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read and validate an existing manifest before opening it. <br /></td></tr>
+<tr class="memitem:a1fef7661682b3195b50ad323faa84603" id="r_a1fef7661682b3195b50ad323faa84603"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a1fef7661682b3195b50ad323faa84603">open</a> ()</td></tr>
+<tr class="memdesc:a1fef7661682b3195b50ad323faa84603"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read and validate an existing manifest before opening it.  <br /></td></tr>
 <tr class="separator:a1fef7661682b3195b50ad323faa84603"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a18b2e44ebc6e1226bc285ef62e75f79d" id="r_a18b2e44ebc6e1226bc285ef62e75f79d"><td class="memItemLeft" align="right" valign="top"><a id="a18b2e44ebc6e1226bc285ef62e75f79d" name="a18b2e44ebc6e1226bc285ef62e75f79d"></a>
-<a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>begin_read</b> (<a class="el" href="classjazz__core_1_1VectorStorage_1_1ReadSession.html">ReadSession</a> &amp;session) const</td></tr>
-<tr class="memdesc:a18b2e44ebc6e1226bc285ef62e75f79d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind an unused session to this open storage. <br /></td></tr>
+<tr class="memitem:a18b2e44ebc6e1226bc285ef62e75f79d" id="r_a18b2e44ebc6e1226bc285ef62e75f79d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a18b2e44ebc6e1226bc285ef62e75f79d">begin_read</a> (<a class="el" href="classjazz__core_1_1VectorStorage_1_1ReadSession.html">ReadSession</a> &amp;session) const</td></tr>
+<tr class="memdesc:a18b2e44ebc6e1226bc285ef62e75f79d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind an unused session to this open storage.  <br /></td></tr>
 <tr class="separator:a18b2e44ebc6e1226bc285ef62e75f79d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab64f472f7f88f6c33d2f1bf0f089a226" id="r_ab64f472f7f88f6c33d2f1bf0f089a226"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#ab64f472f7f88f6c33d2f1bf0f089a226">append</a> (const <a class="el" href="classjazz__elements_1_1Block.html">Block</a> &amp;embedding, const <a class="el" href="classjazz__elements_1_1Tuple.html">Tuple</a> &amp;metadata, Id &amp;id)</td></tr>
+<tr class="memitem:ab64f472f7f88f6c33d2f1bf0f089a226" id="r_ab64f472f7f88f6c33d2f1bf0f089a226"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#ab64f472f7f88f6c33d2f1bf0f089a226">append</a> (const <a class="el" href="classjazz__elements_1_1Block.html">Block</a> &amp;embedding, const <a class="el" href="classjazz__elements_1_1Tuple.html">Tuple</a> &amp;metadata, <a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a> &amp;id)</td></tr>
 <tr class="memdesc:ab64f472f7f88f6c33d2f1bf0f089a226"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a rank-1 embedding of the configured type and width and its metadata Tuple.  <br /></td></tr>
 <tr class="separator:ab64f472f7f88f6c33d2f1bf0f089a226"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c3ff2c844b9feb91b007f88e291705b" id="r_a8c3ff2c844b9feb91b007f88e291705b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a8c3ff2c844b9feb91b007f88e291705b">remove</a> (Id id)</td></tr>
+<tr class="memitem:a8c3ff2c844b9feb91b007f88e291705b" id="r_a8c3ff2c844b9feb91b007f88e291705b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a8c3ff2c844b9feb91b007f88e291705b">remove</a> (<a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a> id)</td></tr>
 <tr class="memdesc:a8c3ff2c844b9feb91b007f88e291705b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tombstone a live row, preserving its ID and slot.  <br /></td></tr>
 <tr class="separator:a8c3ff2c844b9feb91b007f88e291705b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -148,48 +159,54 @@ Public Member Functions</h2></td></tr>
 Static Public Attributes</h2></td></tr>
 <tr class="memitem:af47e8d467d5806559676acd1dad2d40a" id="r_af47e8d467d5806559676acd1dad2d40a"><td class="memItemLeft" align="right" valign="top"><a id="af47e8d467d5806559676acd1dad2d40a" name="af47e8d467d5806559676acd1dad2d40a"></a>
 static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>CELLS_PER_EMBEDDING_BLOCK</b> = 512</td></tr>
+<tr class="memdesc:af47e8d467d5806559676acd1dad2d40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of cells in one unit of embedding width. <br /></td></tr>
 <tr class="separator:af47e8d467d5806559676acd1dad2d40a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8957680cc13576d02bbf067aa668192d" id="r_a8957680cc13576d02bbf067aa668192d"><td class="memItemLeft" align="right" valign="top"><a id="a8957680cc13576d02bbf067aa668192d" name="a8957680cc13576d02bbf067aa668192d"></a>
 static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>FORMAT_VERSION</b> = 1</td></tr>
+<tr class="memdesc:a8957680cc13576d02bbf067aa668192d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Supported storage format version. <br /></td></tr>
 <tr class="separator:a8957680cc13576d02bbf067aa668192d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:a84e29aca441db39f1bd4fcd15a3c4bc9" id="r_a84e29aca441db39f1bd4fcd15a3c4bc9"><td class="memItemLeft" align="right" valign="top"><a id="a84e29aca441db39f1bd4fcd15a3c4bc9" name="a84e29aca441db39f1bd4fcd15a3c4bc9"></a>
-<a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>manifest_locator</b> () const noexcept</td></tr>
+<tr class="memitem:a84e29aca441db39f1bd4fcd15a3c4bc9" id="r_a84e29aca441db39f1bd4fcd15a3c4bc9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a84e29aca441db39f1bd4fcd15a3c4bc9">manifest_locator</a> () const noexcept</td></tr>
 <tr class="separator:a84e29aca441db39f1bd4fcd15a3c4bc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf37a708d10be46643211074db1cdaf3" id="r_abf37a708d10be46643211074db1cdaf3"><td class="memItemLeft" align="right" valign="top"><a id="abf37a708d10be46643211074db1cdaf3" name="abf37a708d10be46643211074db1cdaf3"></a>
-<a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>page_locator</b> (PageId page) const noexcept</td></tr>
+<tr class="memitem:abf37a708d10be46643211074db1cdaf3" id="r_abf37a708d10be46643211074db1cdaf3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#abf37a708d10be46643211074db1cdaf3">page_locator</a> (<a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a> page) const noexcept</td></tr>
+<tr class="memdesc:abf37a708d10be46643211074db1cdaf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derive the locator for an embeddings and liveness page.  <br /></td></tr>
 <tr class="separator:abf37a708d10be46643211074db1cdaf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3385a2a712b61dda5db061f95e11f0ef" id="r_a3385a2a712b61dda5db061f95e11f0ef"><td class="memItemLeft" align="right" valign="top"><a id="a3385a2a712b61dda5db061f95e11f0ef" name="a3385a2a712b61dda5db061f95e11f0ef"></a>
-<a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>metadata_locator</b> (Id id) const noexcept</td></tr>
+<tr class="memitem:a3385a2a712b61dda5db061f95e11f0ef" id="r_a3385a2a712b61dda5db061f95e11f0ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a3385a2a712b61dda5db061f95e11f0ef">metadata_locator</a> (<a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a> id) const noexcept</td></tr>
+<tr class="memdesc:a3385a2a712b61dda5db061f95e11f0ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derive the locator for a vector's metadata.  <br /></td></tr>
 <tr class="separator:a3385a2a712b61dda5db061f95e11f0ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac21f13eb285859a2e50396075d453a9a" id="r_ac21f13eb285859a2e50396075d453a9a"><td class="memItemLeft" align="right" valign="top"><a id="ac21f13eb285859a2e50396075d453a9a" name="ac21f13eb285859a2e50396075d453a9a"></a>
-<a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>load_page</b> (PageId page, <a class="el" href="classjazz__core_1_1VectorStorage_1_1PageView.html">PageView</a> &amp;view) const</td></tr>
+<tr class="memitem:ac21f13eb285859a2e50396075d453a9a" id="r_ac21f13eb285859a2e50396075d453a9a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#ac21f13eb285859a2e50396075d453a9a">load_page</a> (<a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a> page, <a class="el" href="classjazz__core_1_1VectorStorage_1_1PageView.html">PageView</a> &amp;view) const</td></tr>
+<tr class="memdesc:ac21f13eb285859a2e50396075d453a9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pin a cached page or load and validate it from the backing Container. The caller holds the storage lock.  <br /></td></tr>
 <tr class="separator:ac21f13eb285859a2e50396075d453a9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4ba34036e978ab2e75a61218476bb736" id="r_a4ba34036e978ab2e75a61218476bb736"><td class="memItemLeft" align="right" valign="top"><a id="a4ba34036e978ab2e75a61218476bb736" name="a4ba34036e978ab2e75a61218476bb736"></a>
-<a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>store_manifest</b> (const <a class="el" href="structjazz__core_1_1VectorStorage_1_1Manifest.html">Manifest</a> &amp;manifest)</td></tr>
+<tr class="memitem:a4ba34036e978ab2e75a61218476bb736" id="r_a4ba34036e978ab2e75a61218476bb736"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a4ba34036e978ab2e75a61218476bb736">store_manifest</a> (const <a class="el" href="structjazz__core_1_1VectorStorage_1_1Manifest.html">Manifest</a> &amp;manifest)</td></tr>
+<tr class="memdesc:a4ba34036e978ab2e75a61218476bb736"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a manifest Tuple to the backing entity.  <br /></td></tr>
 <tr class="separator:a4ba34036e978ab2e75a61218476bb736"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a898a98d2c73e7152eeabac3a6e4deb55" id="r_a898a98d2c73e7152eeabac3a6e4deb55"><td class="memItemLeft" align="right" valign="top"><a id="a898a98d2c73e7152eeabac3a6e4deb55" name="a898a98d2c73e7152eeabac3a6e4deb55"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>invalidate_page</b> (PageId page)</td></tr>
+<tr class="memitem:a898a98d2c73e7152eeabac3a6e4deb55" id="r_a898a98d2c73e7152eeabac3a6e4deb55"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classjazz__core_1_1VectorStorage.html#a898a98d2c73e7152eeabac3a6e4deb55">invalidate_page</a> (<a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a> page)</td></tr>
+<tr class="memdesc:a898a98d2c73e7152eeabac3a6e4deb55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop the cache reference to a page. Outstanding views retain their pins.  <br /></td></tr>
 <tr class="separator:a898a98d2c73e7152eeabac3a6e4deb55"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a016426f4e05e11c7314e66e502009876" id="r_a016426f4e05e11c7314e66e502009876"><td class="memItemLeft" align="right" valign="top"><a id="a016426f4e05e11c7314e66e502009876" name="a016426f4e05e11c7314e66e502009876"></a>
 <a class="el" href="classjazz__elements_1_1Container.html">Container</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>backing</b></td></tr>
+<tr class="memdesc:a016426f4e05e11c7314e66e502009876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borrowed owner of the database blocks and transactions. <br /></td></tr>
 <tr class="separator:a016426f4e05e11c7314e66e502009876"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab6f6e0e81f22191ffd06157d4317215e" id="r_ab6f6e0e81f22191ffd06157d4317215e"><td class="memItemLeft" align="right" valign="top"><a id="ab6f6e0e81f22191ffd06157d4317215e" name="ab6f6e0e81f22191ffd06157d4317215e"></a>
 const <a class="el" href="structjazz__elements_1_1Locator.html">Locator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>entity</b></td></tr>
+<tr class="memdesc:ab6f6e0e81f22191ffd06157d4317215e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Backing base and entity with an empty key. <br /></td></tr>
 <tr class="separator:ab6f6e0e81f22191ffd06157d4317215e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2ee0d04790cbbd63a2b279d662d9981" id="r_aa2ee0d04790cbbd63a2b279d662d9981"><td class="memItemLeft" align="right" valign="top"><a id="aa2ee0d04790cbbd63a2b279d662d9981" name="aa2ee0d04790cbbd63a2b279d662d9981"></a>
 const size_t&#160;</td><td class="memItemRight" valign="bottom"><b>cache_pages</b></td></tr>
+<tr class="memdesc:aa2ee0d04790cbbd63a2b279d662d9981"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum number of pages retained between reads. <br /></td></tr>
 <tr class="separator:aa2ee0d04790cbbd63a2b279d662d9981"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad95ced0272ae6fb6093727d105199cfc" id="r_ad95ced0272ae6fb6093727d105199cfc"><td class="memItemLeft" align="right" valign="top"><a id="ad95ced0272ae6fb6093727d105199cfc" name="ad95ced0272ae6fb6093727d105199cfc"></a>
 <a class="el" href="structjazz__core_1_1VectorStorage_1_1Manifest.html">Manifest</a>&#160;</td><td class="memItemRight" valign="bottom"><b>descriptor</b> {}</td></tr>
+<tr class="memdesc:ad95ced0272ae6fb6093727d105199cfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current manifest, protected by storage_lock. <br /></td></tr>
 <tr class="separator:ad95ced0272ae6fb6093727d105199cfc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9bacbc6781508f710631a85993b7c553" id="r_a9bacbc6781508f710631a85993b7c553"><td class="memItemLeft" align="right" valign="top"><a id="a9bacbc6781508f710631a85993b7c553" name="a9bacbc6781508f710631a85993b7c553"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>opened</b> = false</td></tr>
+<tr class="memdesc:a9bacbc6781508f710631a85993b7c553"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the storage has a validated manifest. <br /></td></tr>
 <tr class="separator:a9bacbc6781508f710631a85993b7c553"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae47e6060a7225dc14bd11c549a2fb35b" id="r_ae47e6060a7225dc14bd11c549a2fb35b"><td class="memItemLeft" align="right" valign="top"><a id="ae47e6060a7225dc14bd11c549a2fb35b" name="ae47e6060a7225dc14bd11c549a2fb35b"></a>
 std::shared_mutex&#160;</td><td class="memItemRight" valign="bottom"><b>storage_lock</b></td></tr>
@@ -200,7 +217,8 @@ std::mutex&#160;</td><td class="memItemRight" valign="bottom"><b>cache_lock</b><
 <tr class="memdesc:aac9c7e677821156954fc11a6707f8495"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquired after storage_lock. <br /></td></tr>
 <tr class="separator:aac9c7e677821156954fc11a6707f8495"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aac9f47245ba3f78ac7ecfc1c25943acd" id="r_aac9f47245ba3f78ac7ecfc1c25943acd"><td class="memItemLeft" align="right" valign="top"><a id="aac9f47245ba3f78ac7ecfc1c25943acd" name="aac9f47245ba3f78ac7ecfc1c25943acd"></a>
-std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="structjazz__core_1_1VectorStorage_1_1CachedPage.html">CachedPage</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>pages</b></td></tr>
+std::unordered_map&lt; <a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a>, std::shared_ptr&lt; const <a class="el" href="structjazz__core_1_1VectorStorage_1_1CachedPage.html">CachedPage</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>pages</b></td></tr>
+<tr class="memdesc:aac9f47245ba3f78ac7ecfc1c25943acd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cached page pins, protected by cache_lock. <br /></td></tr>
 <tr class="separator:aac9f47245ba3f78ac7ecfc1c25943acd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -245,9 +263,11 @@ std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="str
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Bind storage to a backend entity. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">backing</td><td>Existing block owner and key-value Container. </td></tr>
+    <tr><td class="paramname">backing</td><td>Existing block owner and key-value Container. It must outlive the storage and its page views. </td></tr>
     <tr><td class="paramname">entity</td><td>Its storage locator with base and entity set, and key empty. </td></tr>
     <tr><td class="paramname">cache_pages</td><td>Number of page transactions retained between reads. Zero disables retention. </td></tr>
   </table>
@@ -274,7 +294,61 @@ std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="str
 </div><div class="memdoc">
 
 <p>Create a new entity and manifest using the backing Container. </p>
-<p>Validate the type, dimensions and complete page size against Jazz's Block limits before allocating. </p>
+<p>Validate the type, dimensions and complete page size against Jazz's Block limits before allocating.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">layout</td><td>Embedding type and dimensions for the new database. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if validation or creation fails. </dd></dl>
+
+</div>
+</div>
+<a id="a1fef7661682b3195b50ad323faa84603" name="a1fef7661682b3195b50ad323faa84603"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fef7661682b3195b50ad323faa84603">&#9670;&#160;</a></span>open()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a> jazz_core::VectorStorage::open </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read and validate an existing manifest before opening it. </p>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if the manifest cannot be read or is invalid. </dd></dl>
+
+</div>
+</div>
+<a id="a18b2e44ebc6e1226bc285ef62e75f79d" name="a18b2e44ebc6e1226bc285ef62e75f79d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18b2e44ebc6e1226bc285ef62e75f79d">&#9670;&#160;</a></span>begin_read()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a> jazz_core::VectorStorage::begin_read </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage_1_1ReadSession.html">ReadSession</a> &amp;&#160;</td>
+          <td class="paramname"><em>session</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bind an unused session to this open storage. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">session</td><td>Unbound session that acquires the storage read lock on success. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if the session cannot be bound. </dd></dl>
 
 </div>
 </div>
@@ -299,7 +373,7 @@ std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="str
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">Id &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a> &amp;&#160;</td>
           <td class="paramname"><em>id</em>&#160;</td>
         </tr>
         <tr>
@@ -311,7 +385,16 @@ std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="str
 </div><div class="memdoc">
 
 <p>Add a rank-1 embedding of the configured type and width and its metadata Tuple. </p>
-<p>Serialize writers. Store the advanced next_id and revision first, then the metadata, then the replacement page with its new live row. The page write publishes the row. A failed insert may leave an unused ID or orphan metadata, which is invisible to readers without a live row. Build each replacement through the backing Container, finalize its block hash and drop the old cache entry after publication. Outstanding views keep their old transaction alive. </p>
+<p>Serialize writers. Store the advanced next_id and revision first, then the metadata, then the replacement page with its new live row. The page write publishes the row. A failed insert may leave an unused ID or orphan metadata, which is invisible to readers without a live row. Build each replacement through the backing Container, finalize its block hash and drop the old cache entry after publication. Outstanding views keep their old transaction alive.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">embedding</td><td>Rank-1 block matching the configured cell type and embedding width. </td></tr>
+    <tr><td class="paramname">metadata</td><td>Caller-owned Tuple stored under the assigned ID. </td></tr>
+    <tr><td class="paramname">id</td><td>Receives the ID of the published row on success. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if validation or storage fails. </dd></dl>
 
 </div>
 </div>
@@ -324,7 +407,7 @@ std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="str
         <tr>
           <td class="memname"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a> jazz_core::VectorStorage::remove </td>
           <td>(</td>
-          <td class="paramtype">Id&#160;</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a>&#160;</td>
           <td class="paramname"><em>id</em></td><td>)</td>
           <td></td>
         </tr>
@@ -332,7 +415,225 @@ std::unordered_map&lt; PageId, std::shared_ptr&lt; const <a class="el" href="str
 </div><div class="memdoc">
 
 <p>Tombstone a live row, preserving its ID and slot. </p>
-<p>Advance the revision, publish the replacement page with the live bit cleared, then clean up the metadata key. Once the tombstone is stored the row is removed, even if cleanup must be retried. The old row bytes may still serve graph traversal until the HNSW index is updated or rebuilt. </p>
+<p>Advance the revision, publish the replacement page with the live bit cleared, then clean up the metadata key. Once the tombstone is stored the row is removed, even if cleanup must be retried. The old row bytes may still serve graph traversal until the HNSW index is updated or rebuilt.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>ID of the live vector to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if the row is absent or a storage operation fails. </dd></dl>
+
+</div>
+</div>
+<a id="a84e29aca441db39f1bd4fcd15a3c4bc9" name="a84e29aca441db39f1bd4fcd15a3c4bc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84e29aca441db39f1bd4fcd15a3c4bc9">&#9670;&#160;</a></span>manifest_locator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjazz__elements_1_1Locator.html">Locator</a> jazz_core::VectorStorage::manifest_locator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>Locator for the manifest key in the backing entity. </dd></dl>
+
+</div>
+</div>
+<a id="abf37a708d10be46643211074db1cdaf3" name="abf37a708d10be46643211074db1cdaf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf37a708d10be46643211074db1cdaf3">&#9670;&#160;</a></span>page_locator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjazz__elements_1_1Locator.html">Locator</a> jazz_core::VectorStorage::page_locator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a>&#160;</td>
+          <td class="paramname"><em>page</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Derive the locator for an embeddings and liveness page. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">page</td><td>Page index to encode in the key. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Locator for the page Tuple in the backing entity. </dd></dl>
+
+</div>
+</div>
+<a id="a3385a2a712b61dda5db061f95e11f0ef" name="a3385a2a712b61dda5db061f95e11f0ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3385a2a712b61dda5db061f95e11f0ef">&#9670;&#160;</a></span>metadata_locator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjazz__elements_1_1Locator.html">Locator</a> jazz_core::VectorStorage::metadata_locator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage.html#a35dc91b8c20718bc14d5c3fe688afa05">Id</a>&#160;</td>
+          <td class="paramname"><em>id</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Derive the locator for a vector's metadata. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>Vector ID to encode in the key. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Locator for the metadata Tuple in the backing entity. </dd></dl>
+
+</div>
+</div>
+<a id="ac21f13eb285859a2e50396075d453a9a" name="ac21f13eb285859a2e50396075d453a9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac21f13eb285859a2e50396075d453a9a">&#9670;&#160;</a></span>load_page()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a> jazz_core::VectorStorage::load_page </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a>&#160;</td>
+          <td class="paramname"><em>page</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage_1_1PageView.html">PageView</a> &amp;&#160;</td>
+          <td class="paramname"><em>view</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pin a cached page or load and validate it from the backing Container. The caller holds the storage lock. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">page</td><td>Index of the page to load. </td></tr>
+    <tr><td class="paramname">view</td><td>Receives the pinned page on success. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if the page cannot be read or is invalid. </dd></dl>
+
+</div>
+</div>
+<a id="a4ba34036e978ab2e75a61218476bb736" name="a4ba34036e978ab2e75a61218476bb736"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ba34036e978ab2e75a61218476bb736">&#9670;&#160;</a></span>store_manifest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejazz__elements.html#ad1de9f0d4fc6192bb22f21e2862add3f">StatusCode</a> jazz_core::VectorStorage::store_manifest </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structjazz__core_1_1VectorStorage_1_1Manifest.html">Manifest</a> &amp;&#160;</td>
+          <td class="paramname"><em>manifest</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write a manifest Tuple to the backing entity. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">manifest</td><td>Descriptor to encode and store. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SERVICE_NO_ERROR on success, or an error status if the manifest cannot be stored. </dd></dl>
+
+</div>
+</div>
+<a id="a898a98d2c73e7152eeabac3a6e4deb55" name="a898a98d2c73e7152eeabac3a6e4deb55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a898a98d2c73e7152eeabac3a6e4deb55">&#9670;&#160;</a></span>invalidate_page()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jazz_core::VectorStorage::invalidate_page </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjazz__core_1_1VectorStorage.html#a011342530f0f2725b30f998a5a0845ce">PageId</a>&#160;</td>
+          <td class="paramname"><em>page</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Drop the cache reference to a page. Outstanding views retain their pins. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">page</td><td>Index of the page to evict. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
